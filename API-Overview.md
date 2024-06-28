@@ -9,7 +9,7 @@ Each endpoint corresponds to a stage in the narrative development process:
 
 - **Ideation Stage**
   - `POST /generate-background-story/` - Generate a background story for the ideation phase. [More Details](Background‐Story‐Generation)
-  - `POST /refine-background-story/` - Regenerates the story based on author feedback. [More Details](Background‐Story‐Refinement)
+  - `POST /refine-background-story/` - Refine a background story by incorporating the narrative engineer's feedback. [More Details](Background‐Story‐Refinement)
 
 - **Meaning Making Stage**
   - `POST /generate-interactive-narrative/` - Creates a detailed interactive narrative structure. [More Details](Interactive‐Narrative‐Generation)
