@@ -8,7 +8,7 @@ This documentation provides an overview of all available API endpoints, guiding 
 Each endpoint corresponds to a stage in the narrative development process:
 
 - **Ideation Stage**
-  - `POST /generate-background-story/` - Initiates the generation of background story ideas. [More Details](Background‐Story‐Generation)
+  - `POST /generate-background-story/` - Generate a background story for the ideation phase. [More Details](Background‐Story‐Generation)
   - `POST /refine-background-story/` - Regenerates the story based on author feedback. [More Details](Background‐Story‐Refinement)
 
 - **Meaning Making Stage**
