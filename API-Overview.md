@@ -12,7 +12,7 @@ Each endpoint corresponds to a stage in the narrative development process:
   - `POST /refine-background-story/` - Refine a background story by incorporating the narrative engineer's feedback. [More Details](Background‐Story‐Refinement)
 
 - **Meaning Making Stage**
-  - `POST /generate-interactive-narrative/` - Creates a detailed interactive narrative structure. [More Details](Interactive‐Narrative‐Generation)
+  - `POST /generate-protostory/` - Creates a protostory based on the provided inputs.. [More Details](Protostory‐Generation)
   - `POST /refine-interactive-narrative/` - Updates the interactive narrative with the author's feedback. [More Details](Interactive‐Narrative‐Refinement)
 
 
