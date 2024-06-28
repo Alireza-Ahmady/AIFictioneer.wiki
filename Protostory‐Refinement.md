@@ -4,7 +4,7 @@
 The Refine Protostory endpoint is designed to refine an existing protostory based on the narrative engineer's feedback. It adjusts and updates narrative elements as per the feedback, while ensuring that the remaining parts of the protostory are left intact.
 
 ## Endpoint
-`POST /api/refine-narrative-space/`
+`POST /api/refine-protostory/`
 
 ## Headers
 Content-Type: application/json
